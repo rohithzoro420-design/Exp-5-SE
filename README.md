@@ -1,8 +1,8 @@
 # Student Enrollment System
 
-# Reg No: 212225040013
-# Name: Aishwarya R 
-# Date: 27-11-2026
+# Reg No: 212225040122
+# Name: Rohith S
+# Date: 04-12-2026
 
 
 # AIM:
@@ -40,11 +40,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
-<img width="1240" height="892" alt="image" src="https://github.com/user-attachments/assets/d817066f-f94d-4cdc-a620-9ec54e537c96" />
-
-
-
-
+<img width="1027" height="769" alt="image" src="https://github.com/user-attachments/assets/0ec5b38c-ecd1-4f2a-be21-794649be7216" />
 
 # CLASS DIAGRAM
 
@@ -60,10 +56,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-<img width="1241" height="896" alt="image" src="https://github.com/user-attachments/assets/274e3593-cfdf-4c84-940b-e62ade02f0e1" />
-
-
-
+<img width="1027" height="774" alt="image" src="https://github.com/user-attachments/assets/9d3d84aa-c6e9-4716-b2cc-db0d8b84f5b0" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -71,11 +64,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-<img width="1238" height="897" alt="image" src="https://github.com/user-attachments/assets/9b479585-628f-4e44-9b95-bfc05654fe1f" />
-
-
-
-
+<img width="1025" height="777" alt="image" src="https://github.com/user-attachments/assets/59bd9426-5a52-4c48-b763-a371c3b64e1f" />
 
 # PACKAGE DIAGRAM:
 
@@ -85,9 +74,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-<img width="1232" height="897" alt="image" src="https://github.com/user-attachments/assets/92cd689a-3957-4082-87a9-9f6011563235" />
-
-
+<img width="1059" height="810" alt="image" src="https://github.com/user-attachments/assets/41944e5f-7145-4ab7-a0b7-27448e0b803e" />
 
 # ACTIVITY DIAGRAM:
 
@@ -101,10 +88,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-<img width="1236" height="892" alt="image" src="https://github.com/user-attachments/assets/ccbe1347-5139-4f11-b6a1-31f2b66f7625" />
-
-
-
+<img width="1053" height="798" alt="image" src="https://github.com/user-attachments/assets/d5fbd07f-1b53-47a9-8dfa-584d3131522d" />
 
 # SEQUENCE DIAGRAM
 
@@ -123,10 +107,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-<img width="1236" height="893" alt="image" src="https://github.com/user-attachments/assets/b34cdfb6-461b-4adb-adb1-be59aaefb66f" />
-
-
-
+<img width="1005" height="770" alt="image" src="https://github.com/user-attachments/assets/888c2ec4-d140-4c31-aaa6-52f0922c63d1" />
 
 # RESULT
 
